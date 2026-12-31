@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Split-circle Threshold emblem: Sage left half, Brass-gold right arc -->
+    <path
+        android:fillColor="#A5B792"
+        android:pathData="M54,28 A26,26 0 0,0 54,80 Z" />
+    <path
+        android:fillColor="#CCA052"
+        android:pathData="M54,28 A26,26 0 0,1 54,80 L54,68 A14,14 0 0,0 54,40 Z" />
+</vector>

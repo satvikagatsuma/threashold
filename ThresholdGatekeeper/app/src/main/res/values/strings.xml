@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Threshold</string>
+    <string name="accessibility_service_label">Threshold Gatekeeper Shield</string>
+    <string name="accessibility_service_description">Detects when guarded apps exceed your daily thresholds or active focus sessions and launches the offline AI Gatekeeper check-in. Also protects Threshold settings against impulsive bypasses.</string>
+    <string name="device_admin_label">Threshold Uninstall Guard</string>
+    <string name="device_admin_description">Adds deliberate friction before Threshold can be uninstalled during moments of impulse. Threshold never locks your screen or wipes data.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_canvas">#111310</color>
+    <color name="elevated_card">#1A1D18</color>
+    <color name="sage_accent">#A5B792</color>
+    <color name="brass_gold">#CCA052</color>
+    <color name="text_primary">#F2F1EC</color>
+</resources>
